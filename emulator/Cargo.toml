@@ -1,0 +1,10 @@
+[package]
+name = "emulator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+argparse = "0.2.2"
+crossterm = "0.29.0"
+hex = "0.4.3"
+ratatui = "0.30.2"
